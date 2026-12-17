@@ -4431,3 +4431,9 @@ button {
   .hero-headline-centered .brushstroke-underline { width: 100%; }
   .results-promise-copy h3 { overflow-wrap: break-word; }
 }
+
+@media (max-width: 680px) {
+  .ai-coverflow-tabs { display: flex; width: 100%; max-width: 360px; gap: 2px; }
+  .ai-coverflow-tab { flex: 1 1 0; min-width: 0; justify-content: center; gap: 5px; padding: 8px 4px; font-size: 12px; }
+  .ai-coverflow-card { width: min(640px, 100%); }
+}

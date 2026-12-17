@@ -1866,7 +1866,7 @@ button {
   }
 
   /* Font-size minimum 14px on all body text — nothing smaller on mobile */
-  p, span, a, li, .hero-disclaimer-1, .hero-disclaimer-2, .proof-card-caption, .footer p, .proof-stat-label, .calendly-placeholder-box span {
+  p, a, li, .hero-disclaimer-1, .hero-disclaimer-2, .proof-card-caption, .footer p, .proof-stat-label, .calendly-placeholder-box span {
     font-size: 14px;
   }
   
@@ -4410,3 +4410,24 @@ button {
 }
 
 @media (max-width: 680px) { .plan-target-grid { grid-template-columns: 1fr !important; } }
+
+/* Phone layouts: preserve inherited headline sizes and avoid double gutters. */
+@media (max-width: 768px) {
+  body > section:not(.hero) { padding-left: 0 !important; padding-right: 0 !important; }
+  .hero-container-centered { padding: 24px 0 32px !important; }
+  .hero-bg-vector-stage { height: auto; padding: 8px 0 0; gap: 22px; }
+  .hero-vector-google-box, .hero-vector-ai-box { transform: none; }
+  .hero-vector-google-logo { width: clamp(160px, 50vw, 210px); }
+  .hero-vector-ai-title-row { justify-content: center; }
+  .hero-vector-symbols-grid { gap: 7px; }
+  .hero-vector-symbol-card { padding: 7px 8px; }
+  .hero-headline-centered { font-size: clamp(34px, 8.4vw, 46px) !important; line-height: 1.15 !important; }
+  .hero-headline-centered .handwritten-wrapper,
+  .hero-headline-centered .hero-reputation-circle-wrapper,
+  .hero-headline-centered .hero-reputation-text,
+  .about-headline .highlight-circle,
+  .about-headline .highlight-text,
+  .results-promise-copy h3 span { font-size: inherit; }
+  .hero-headline-centered .brushstroke-underline { width: 100%; }
+  .results-promise-copy h3 { overflow-wrap: break-word; }
+}
